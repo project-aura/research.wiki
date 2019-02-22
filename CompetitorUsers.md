@@ -1,5 +1,11 @@
 # Public-facing Users
 
+## Our Application
+
+- Users
+- Developers
+- Admins
+
 ## Yelp
 
 - Businesses
@@ -25,3 +31,5 @@
 - Guests (users)
 - Venue owners
 - Partners
+
+## Google
