@@ -1,4 +1,12 @@
-## What are we doing today?
+# Daily Standups
+
+- [Daily Standups](#daily-standups)
+  - [Week 4](#week-4)
+    - [Day 5](#day-5)
+
+## Week 4
+
+### Day 5
 
 - Define the initiative
 - User Stories
