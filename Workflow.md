@@ -4,10 +4,7 @@
   - [Responsibilities](#responsibilities)
   - [Weekly Routine](#weekly-routine)
   - [Sprint Planning](#sprint-planning)
-  - [What are we doing today?](#what-are-we-doing-today)
-  - [Userflow](#userflow)
   - [Sprint 1](#sprint-1)
-  - [Landing Page](#landing-page)
 
 ## Responsibilities
 
@@ -47,26 +44,6 @@
 
 [Epic Reference](https://www.atlassian.com/agile/project-management/epics-stories-themes)
 
-## What are we doing today?
-
-- Define the initiative
-- User Stories
-- Research API
-  - What info can we get from Yelp?
-- Going over today
-- XD Tutorial
-- Brand/Logo Ideas
-- Prep for next week
-- Organize Epic for Project
-- Organize Sprint 1
-
-## Userflow
-
-1. User inputs data
-2. User selects what they want to do
-   - Study, hangout, party, have a meeting, hot date
-3. Aura suggests locations
-
 ## Sprint 1
 
 - Landing Page
@@ -84,7 +61,3 @@
 - Create 5 Locations
   - What types of info does we want?
   - List of things we want.
-
-## Landing Page
-
-- Choose your Aura
