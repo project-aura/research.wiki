@@ -1,11 +1,11 @@
-#Scrum Master and Product Owner Roles
+# Scrum Master and Product Owner Roles
 
-##Responsibilities 
+## Responsibilities 
 - Provide the team with specific tasks and goals
 - Create timelines
     - Checking in to make sure we're on schedule
 
-##Weekly Routine
+## Weekly Routine
 - Present tasks to team
 - Assign tasks and create timeline
     - Ask how long do they think the task will take them?
@@ -18,7 +18,7 @@
         - What will you do?
         - What are your obstacles?
 
-##Sprint Planning
+## Sprint Planning
 - What are times we can meet?
 - Set aside time to create a schedule for us
     - Friday
@@ -35,7 +35,7 @@
 
 [Epic Reference](https://www.atlassian.com/agile/project-management/epics-stories-themes)
 
-##What are we doing today?
+## What are we doing today?
 - Define the initiative
 - User Stories
 - Research API
@@ -47,13 +47,13 @@
 - Organize Epic for Project
 - Organize Sprint 1
 
-##Userflow
+## Userflow
 1. User inputs data
 2. User selects what they want to do
     - Study, hangout, party, have a meeting, hot date
 3. Aura suggests locations
 
-##Sprint 1
+## Sprint 1
 - Landing Page
 - Build UI Prototype with Wireframe
 - Define Userflow
@@ -71,7 +71,7 @@
     - What types of info does we want?
     - List of things we want.
 
-##Landing Page
+## Landing Page
 - Choose your Aura
 
 
