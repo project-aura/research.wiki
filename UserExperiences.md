@@ -1,5 +1,9 @@
 # Use Cases
 
+- [Use Cases](#use-cases)
+  - [Who are our users?](#who-are-our-users)
+  - [Problems with Yelp (vanilla)](#problems-with-yelp-vanilla)
+
 What kind of vibe are you looking for when you visit a location?
 
 - Casual
