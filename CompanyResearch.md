@@ -5,7 +5,7 @@
     - [General](#general)
     - [Yelp Events](#yelp-events)
     - [Yelp Account](#yelp-account)
-  - [Technologies](#technologies)
+    - [APIs](#apis)
 
 ## Yelp
 
@@ -36,4 +36,8 @@
 - Followers
 - Following
 
-## Technologies
+### APIs
+
+[Yelp Fusion](https://www.yelp.com/fusion) - "Come build with us using our REST API to help connect consumers and great local businesses!"
+
+[Yelp Sample Data](https://www.yelp.com/dataset) - "Access a subset of our businesses, reviews, and user data for use in personal, educational, and academic purposes."
