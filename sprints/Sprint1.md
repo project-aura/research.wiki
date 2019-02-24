@@ -17,7 +17,7 @@
 
 We detail our work for the week and create backlog tasks for the sprint to come.
 
-Retrospective: we detail how well we did for this sprint and what we need to work on for the next sprint.
+Retrospective: we detail how well / poorly we did for this sprint and what we need to work on for the next sprint. (Shows that the team is working on their flaws together)
 
 ## What do we need to get done this week?
 
@@ -54,13 +54,15 @@ We also need to create 5 locations for Aura's database of locations. This is bec
 
 ### Questions
 
-- Can we change the name of the GitHub Organization to "aura"?
-- Should we have a staging version of our current "client" and "server" repos? Do you guys care to have 3 separate environements or just two?
+- [ ] Can we change the name of the GitHub Organization to "aura"?
+- [ ] Should we have a staging version of our current "client" and "server" repos? Do you guys care to have 3 separate environements or just two?
   - I kinda want to pick Andrew's brain about having repos called "development", "staging", and "production" / "aura.github.io"
   - We could have the three repos with a "client" and "server" folder in each of them.
   - Every week, one of us can push to the production repo after all testing and checks are completed.
-- Can we use Yelp's sample data instead of making our own? Or do you want to start fresh?
-- How do we want to track velocity?
+- [ ] Should we split our design document among the repos they pertain to, or centralize the documentation for all features?
+- [ ] Do you guys want to document the standups?
+- [ ] Can we use Yelp's sample data instead of making our own? Or do you want to start fresh?
+- [ ] How do we want to track velocity?
   - Points?
   - Hour estimates?
 
@@ -73,12 +75,22 @@ We need to discuss some things and hopefully get them organized:
 - Scope: I was thinking we each could start with one feature or pair program one full feature (the slice of the cake, according to Andrew)
 - Core Use Cases: 2 or 3 use cases that capture the purpose of the application. Similar to the mission / vision statement, but in use case form. Needed??
 - Translate our brainstorm use cases into issues and get them onto the kanban board.
+- Feature focus: Making sure that everyone can learn to do everything that involves their feature.
+  - Requirements
+  - Planning
+  - Design
+    - Security
+    - Data
+    - Front-end
+    - Back-end
+  - Documentation
+  - Testing
+  - Analytics
+    - Popular interview question. "What are the quantitative metric of how you affected an application
 
 ## Standups
 
 ### Monday
-
-Does everyone want to document their standups???
 
 Devon:
 
