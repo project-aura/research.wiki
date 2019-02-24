@@ -82,6 +82,17 @@ Epic Example:
   - Hour estimates?
 
 ### Answers
+- Should we split our design document among the repos they pertain to, or centralize the documentation for all features?
+    - Devon: We should centralize all of our documentation so that everyone can see them.  
+    
+- Do you guys want to document the standups?
+    - Devon: No, I see no need to document the standups.  As long as we are getting the work done and we can maintain clear communication at the standups.
+
+- Can we use Yelp's sample data instead of making our own? Or do you want to start fresh?
+    - Devon: You can use Yelp as a reference and even take some stuff from Yelp.  But I also would like to add data that is different than Yelp so that we can stand out.  Such as the "aura" or "typical crowd."  Get creative, this is up to whoever is working on this task.
+    
+- How do we want to track velocity?
+  - Devon: This is Emily's decision.
 
 ### Comments
 
