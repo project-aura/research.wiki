@@ -1,18 +1,30 @@
-# Sprint 1
+# Sprint 1 (Week 5)
 
-- [Sprint 1](#sprint-1)
+- [Sprint 1 (Week 5)](#sprint-1-week-5)
+  - [Summary](#summary)
   - [What do we need to get done this week?](#what-do-we-need-to-get-done-this-week)
     - [Landing Page](#landing-page)
     - [Build Basic UI](#build-basic-ui)
     - [Create 5 Locations](#create-5-locations)
     - [Questions](#questions)
+    - [Answers](#answers)
+    - [Comments](#comments)
+  - [Standups](#standups)
+    - [Monday](#monday)
+  - [Retrospective](#retrospective)
+
+## Summary
+
+We detail our work for the week and create backlog tasks for the sprint to come.
+
+Retrospective: we detail how well we did for this sprint and what we need to work on for the next sprint.
 
 ## What do we need to get done this week?
 
-- Landing Page
-- Build basic UI
-- Create 5 Locations
-- Design Epic and Calender for Project Aura
+- [ ] Landing Page
+- [ ] Build basic UI
+- [ ] Create 5 Locations
+- [ ] Design Epic and Calender for Project Aura
 
 ### Landing Page
 
@@ -28,10 +40,10 @@ The landing page will tell the user what Aura is all about. We can include but a
 
 We want to build a working website by the end of this week. The work will be split up into:
 
-- Create Header
-- Design User Input
-- Design Trip Selector
-- Return a suggested destination using the users inputs
+- [ ] Create Header
+- [ ] Design User Input
+- [ ] Design Trip Selector
+- [ ] Return a suggested destination using the users inputs
 
 ### Create 5 Locations
 
@@ -47,3 +59,37 @@ We also need to create 5 locations for Aura's database of locations. This is bec
   - I kinda want to pick Andrew's brain about having repos called "development", "staging", and "production" / "aura.github.io"
   - We could have the three repos with a "client" and "server" folder in each of them.
   - Every week, one of us can push to the production repo after all testing and checks are completed.
+- Can we use Yelp's sample data instead of making our own? Or do you want to start fresh?
+- How do we want to track velocity?
+  - Points?
+  - Hour estimates?
+
+### Answers
+
+### Comments
+
+We need to discuss some things and hopefully get them organized:
+
+- Scope: I was thinking we each could start with one feature or pair program one full feature (the slice of the cake, according to Andrew)
+- Core Use Cases: 2 or 3 use cases that capture the purpose of the application. Similar to the mission / vision statement, but in use case form. Needed??
+- Translate our brainstorm use cases into issues and get them onto the kanban board.
+
+## Standups
+
+### Monday
+
+Does everyone want to document their standups???
+
+Devon:
+
+- Done:
+- Todo:
+- Blocked:
+
+## Retrospective
+
+What did we do well?
+
+What went wrong?
+
+What can we do differently?
