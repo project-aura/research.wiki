@@ -30,6 +30,8 @@ Retrospective: we detail how well / poorly we did for this sprint and what we ne
 
 The landing page will tell the user what Aura is all about. We can include but are not limited to:
 
+organization-name.github.io
+
 - Mission Statement
 - Purpose
 - Problem
@@ -43,11 +45,16 @@ We want to build a working website by the end of this week. The work will be spl
 - [ ] Create Header
 - [ ] Design User Input
 - [ ] Design Trip Selector
+
+
+
 - [ ] Return a suggested destination using the users inputs
 
 ### Create 5 Locations
 
 We also need to create 5 locations for Aura's database of locations. This is because we are not using the Yelp API yet.
+
+- Make sure that each location is distinct
 
 - Decide what traits these locations will have
 - What is the "aura" of the location?
@@ -69,19 +76,24 @@ Epic Example:
 
 ### Questions
 
-- [ ] Can we change the name of the GitHub Organization to "aura"?
+- [X] Can we change the name of the GitHub Organization to "aura"?
 - [ ] Should we have a staging version of our current "client" and "server" repos? Do you guys care to have 3 separate environements or just two?
   - I kinda want to pick Andrew's brain about having repos called "development", "staging", and "production" / "aura.github.io"
   - We could have the three repos with a "client" and "server" folder in each of them.
   - Every week, one of us can push to the production repo after all testing and checks are completed.
-- [ ] Should we split our design document among the repos they pertain to, or centralize the documentation for all features?
-- [ ] Do you guys want to document the standups?
-- [ ] Can we use Yelp's sample data instead of making our own? Or do you want to start fresh?
-- [ ] How do we want to track velocity?
+- [X] Should we split our design document among the repos they pertain to, or centralize the documentation for all features?
+      CENTRALIZE
+- [X] Do you guys want to document the standups?
+      NO
+- [X] Can we use Yelp's sample data instead of making our own? Or do you want to start fresh?
+- [X] How do we want to track velocity?
   - Points?
   - Hour estimates?
 
 ### Answers
+- Should we have a staging version of our current "client" and "server" repos? Do you guys care to have 3 separate environements or just two?
+  - 
+
 - Should we split our design document among the repos they pertain to, or centralize the documentation for all features?
     - Devon: We should centralize all of our documentation so that everyone can see them.  
     
