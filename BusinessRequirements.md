@@ -134,5 +134,10 @@ The purpose of Ambiance is to provide users with information about a business or
 - As a designer, I want to create a seamless and intuitive interactive so that users can have a positive experience using it.
 - As a developer, I want to put my website on a stable and reliable server so that it stays active.
 - As a developer, I want to create a style guide so all the pages look consistent.
+- As a developer, I want to target the APIs to request and receive data on companies.
+- As a developer, I want ot parse information from the API so the data is usable.
+- As a developer, I want to create transformers to make my application more extensible.
+- As a developer, I want ot provide a usable data model so that the UI can display data appropriately.
+- As a developer, I want to create endpoints in my server so I can provide the client with information.
 
 #### Admin
