@@ -119,9 +119,10 @@ The purpose of Ambiance is to provide users with information about a business or
 - As a user, I want to understand the categories on the site so that I can better decide what vibe I want.
 - As a user, I want to be able to input my location so that I only see places within reasonable distance.
 - As a user, I want to select the activity I want to do so that I can get appropriate suggestions.
-  = As a user, I want to see the most common activities for a place so that I know if it is suitable for what I want to do.
+- As a user, I want to see the most common activities for a place so that I know if it is suitable for what I want to do.
 - As a user, I want to be able to add tags to a place so it can be categorized by the right descriptors.
 - As a user, I want to have my own account and profile so that my content is customized.
+- As a user, I want to see the social media accounts of the product so I can follow it.
 
 #### Developer
 
@@ -132,5 +133,6 @@ The purpose of Ambiance is to provide users with information about a business or
 - As a designer, I want to make the site responsive so that it can be used on different devices.
 - As a designer, I want to create a seamless and intuitive interactive so that users can have a positive experience using it.
 - As a developer, I want to put my website on a stable and reliable server so that it stays active.
+- As a developer, I want to create a style guide so all the pages look consistent.
 
 #### Admin
