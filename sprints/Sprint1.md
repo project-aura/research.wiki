@@ -6,6 +6,7 @@
     - [Landing Page](#landing-page)
     - [Build Basic UI](#build-basic-ui)
     - [Create 5 Locations](#create-5-locations)
+    - [Create Epics and Calender](#create-epics-and-calender)
     - [Questions](#questions)
     - [Answers](#answers)
     - [Comments](#comments)
@@ -46,9 +47,7 @@ We want to build a working website by the end of this week. The work will be spl
 - [ ] Design User Input
 - [ ] Design Trip Selector
 
-
-
-- [ ] Return a suggested destination using the users inputs
+* [ ] Return a suggested destination using the users inputs
 
 ### Create 5 Locations
 
@@ -60,13 +59,16 @@ We also need to create 5 locations for Aura's database of locations. This is bec
 - What is the "aura" of the location?
 
 ### Create Epics and Calender
-In order to provide the team with direction and a deep understanding of the product.  We must create a Epics and a calender.  This includes but is not limited to:
+
+In order to provide the team with direction and a deep understanding of the product. We must create a Epics and a calender. This includes but is not limited to:
+
 - Figure out the high-level tasks that we need to get done by the end of the project.
 - Design Epics
-    - Epics will help when we are creating our user stories.
+  - Epics will help when we are creating our user stories.
 - Create calender of entire project
 
 Epic Definition:
+
 - An epic is a large body of work that can be broken down into a number of smaller stories.
 
 ![](https://blog.craft.io/wp-content/uploads/2017/04/theme-epic-user-story-hierarchy.png)
@@ -76,33 +78,34 @@ Epic Example:
 
 ### Questions
 
-- [X] Can we change the name of the GitHub Organization to "aura"?
+- [x] Can we change the name of the GitHub Organization to "aura"?
 - [ ] Should we have a staging version of our current "client" and "server" repos? Do you guys care to have 3 separate environements or just two?
   - I kinda want to pick Andrew's brain about having repos called "development", "staging", and "production" / "aura.github.io"
   - We could have the three repos with a "client" and "server" folder in each of them.
   - Every week, one of us can push to the production repo after all testing and checks are completed.
-- [X] Should we split our design document among the repos they pertain to, or centralize the documentation for all features?
+- [x] Should we split our design document among the repos they pertain to, or centralize the documentation for all features?
       CENTRALIZE
-- [X] Do you guys want to document the standups?
+- [x] Do you guys want to document the standups?
       NO
-- [X] Can we use Yelp's sample data instead of making our own? Or do you want to start fresh?
-- [X] How do we want to track velocity?
+- [x] Can we use Yelp's sample data instead of making our own? Or do you want to start fresh?
+- [x] How do we want to track velocity?
   - Points?
   - Hour estimates?
 
 ### Answers
+
 - Should we have a staging version of our current "client" and "server" repos? Do you guys care to have 3 separate environements or just two?
-  - 
+
+  -
 
 - Should we split our design document among the repos they pertain to, or centralize the documentation for all features?
-    - Devon: We should centralize all of our documentation so that everyone can see them.  
-    
+  - Devon: We should centralize all of our documentation so that everyone can see them.
 - Do you guys want to document the standups?
-    - Devon: No, I see no need to document the standups.  As long as we are getting the work done and we can maintain clear communication at the standups.
+
+  - Devon: No, I see no need to document the standups. As long as we are getting the work done and we can maintain clear communication at the standups.
 
 - Can we use Yelp's sample data instead of making our own? Or do you want to start fresh?
-    - Devon: You can use Yelp as a reference and even take some stuff from Yelp.  But I also would like to add data that is different than Yelp so that we can stand out.  Such as the "aura" or "typical crowd."  Get creative, this is up to whoever is working on this task.
-    
+  - Devon: You can use Yelp as a reference and even take some stuff from Yelp. But I also would like to add data that is different than Yelp so that we can stand out. Such as the "aura" or "typical crowd." Get creative, this is up to whoever is working on this task.
 - How do we want to track velocity?
   - Devon: This is Emily's decision.
 
@@ -140,6 +143,46 @@ Devon:
 
 What did we do well?
 
+- Good
+  - We completed most of our tasks.
+  - We had a great presentation
+  - Our ability to work in groups helps (pair programming)
+  - Unifying theme
+    - We made a clean marketing page.
+
 What went wrong?
 
+- Stressful
+- Lack of communication
+  - The home page content was changed and Brock changed the styles (useless work)
+- Disorganized
+- Telling people stuff looks bad.
+- Scott didn't take ownership of a task this week and played flex
+
 What can we do differently?
+
+- Communication
+
+  - Changes should be communicated to all members working on it.
+  - It can be better to take step back away from the code and resolve the issue
+  - Each person should pause (chain gang)
+  - Don't be afraid to step and take authority
+
+- Feedback
+
+  - Make some constructive feedback
+  - Try not to just say "this thing sucks"
+
+- Presentation
+
+  - Responding to questions from the crowd.
+  - Work on taking a pause
+
+- Organization
+  - Try to take more ownership of whole features.
+  - Organize the features more by the scope
+    - Each member can be in charge of making user stories.
+  - Pair programming can be utilized more effectively
+  - Try to make open endpoints for the work you will do in the future.
+  - We need to try and overplan this week and see if we can find a happy medium.
+  - Make an architecture with the high level view of how the web works.

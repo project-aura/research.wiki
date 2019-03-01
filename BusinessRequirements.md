@@ -17,12 +17,11 @@
       - [AirBnb](#airbnb)
       - [Festicket](#festicket)
       - [Google](#google)
-  - [Core Use Cases](#core-use-cases)
   - [Use Cases](#use-cases)
-    - [As a **[User]** I want **[Feature]** because **[Reason]**](#as-a-user-i-want-feature-because-reason)
-      - [User](#user)
-      - [Developer](#developer)
-      - [Admin](#admin)
+  - [Auras](#auras)
+    - [Currently Used](#currently-used)
+    - [List of **all** Auras, Separated by categories (gray line)](#list-of-all-auras-separated-by-categories-gray-line)
+    - [Total Auras: 25 (UPDATE AFTER CHANGES)](#total-auras-25-update-after-changes)
 
 ## Summary
 
@@ -101,43 +100,90 @@ The purpose of Ambiance is to provide users with information about a business or
 
 #### Google
 
-## Core Use Cases
-
 ## Use Cases
 
-<span style="color:red; font-weight:bold">Disclaimer</span> all use cases in this document have not been made into issues yet.
+Refer to organization backlog and issues.
 
-### As a **[User]** I want **[Feature]** because **[Reason]**
+## Auras
 
-#### User
+### Currently Used
 
-- As a user, I want a website so that I can know more about the product.
-- As a user, I want a landing page so that I can learn about the product.
-- As a user, I want to see photos and videos of places so that I can sample their ambiance.
-- As a user, I want to read descriptions so I can know more about a place.
-- As a user, I want to filter by the size of my group so I can choose the right place to go.
-- As a user, I want to understand the categories on the site so that I can better decide what vibe I want.
-- As a user, I want to be able to input my location so that I only see places within reasonable distance.
-- As a user, I want to select the activity I want to do so that I can get appropriate suggestions.
-- As a user, I want to see the most common activities for a place so that I know if it is suitable for what I want to do.
-- As a user, I want to be able to add tags to a place so it can be categorized by the right descriptors.
-- As a user, I want to have my own account and profile so that my content is customized.
-- As a user, I want to see the social media accounts of the product so I can follow it.
+1. Cheerful
+2. Inspired
+3. Romantic
+4. Peaceful
+5. Classy
+6. Hipster
+7. Trendy
+8. Spiritual
+9. Silly
+10. Touristy
 
-#### Developer
+### List of **all** Auras, Separated by categories (gray line)
 
-- As a developer, I want to find information so that I can categorize the vibes.
-- As a developer, I want to understand the different APIS available so that I choose which ones to use.
-- As a developer, I want to collect user data so that I can optimize the app.
-- As a developer, I want to understand the purpose of the application so I can translate it into core functions.
-- As a designer, I want to make the site responsive so that it can be used on different devices.
-- As a designer, I want to create a seamless and intuitive interactive so that users can have a positive experience using it.
-- As a developer, I want to put my website on a stable and reliable server so that it stays active.
-- As a developer, I want to create a style guide so all the pages look consistent.
-- As a developer, I want to target the APIs to request and receive data on companies.
-- As a developer, I want ot parse information from the API so the data is usable.
-- As a developer, I want to create transformers to make my application more extensible.
-- As a developer, I want ot provide a usable data model so that the UI can display data appropriately.
-- As a developer, I want to create endpoints in my server so I can provide the client with information.
+### Total Auras: 25 (UPDATE AFTER CHANGES)
 
-#### Admin
+- Cheerful
+- Lively
+
+---
+
+- Imaginative
+- Inspired
+
+---
+
+- Flirty
+- Naughty
+- Romantic
+- Intimate
+
+---
+
+- Peaceful
+- Mellow
+- Idyllic
+
+---
+
+- Adventurous
+- Bold
+- Clever
+
+---
+
+- Classy
+- Upscale
+
+---
+
+- Youthful
+- Hipster
+
+---
+
+- Trendy
+
+---
+
+- Spiritual
+
+---
+
+- Silly
+
+---
+
+- Groovy
+
+---
+
+- Powerful
+
+---
+
+- Exotic
+
+---
+
+- Touristy
