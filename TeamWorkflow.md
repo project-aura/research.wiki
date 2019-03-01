@@ -43,21 +43,3 @@
 [Sprint Planning Cheat Sheet](https://www.leadingagile.com/2012/08/simple-cheat-sheet-to-sprint-planning-meeting/)
 
 [Epic Reference](https://www.atlassian.com/agile/project-management/epics-stories-themes)
-
-## Sprint 1
-
-- Landing Page
-- Build UI Prototype with Wireframe
-- Define Userflow
-  - Basic interaction user will have with the website
-  - How does the user interact with the website?
-- Build basic UI
-  - Header
-  - Body
-    - User input
-      - Personal
-      - Where they want to go
-    - Aura suggest locations
-- Create 5 Locations
-  - What types of info does we want?
-  - List of things we want.
