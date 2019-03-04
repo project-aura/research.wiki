@@ -13,6 +13,10 @@
   - [Standups](#standups)
     - [Monday](#monday)
   - [Retrospective](#retrospective)
+  - [Devon End of Week Notes](#devon-end-of-week-notes)
+    - [High Priority](#high-priority)
+    - [Low Priority](#low-priority)
+    - [Far in the Future](#far-in-the-future)
 
 ## Summary
 
@@ -186,3 +190,97 @@ What can we do differently?
   - Try to make open endpoints for the work you will do in the future.
   - We need to try and overplan this week and see if we can find a happy medium.
   - Make an architecture with the high level view of how the web works.
+
+## Devon End of Week Notes
+
+(Urgent)
+What to do today?:
+
+- Points from review
+- We did great!
+- Go over this list
+
+Go over Sprint 1 with team
+
+- What have we finished?
+  - ASK TEAM
+- What we did well this week?
+  - Did much more than we planned
+- How can we improve?
+  - More communication
+  - Go at a steady pace
+
+Define next steps for UI
+
+- Where are you at?
+- Anything still need to be finished?
+- Create Sprint for next week
+
+### High Priority
+
+What to add for next sprint:
+
+- Have FULL product by the end of the week!
+
+  - Smoke and mirrors if not completely done
+  - Andrew said this multiple times
+
+- Integrate both websites
+  - Same header and splash
+  - Links to both sites
+- UI / Marketing
+  - Add client to git pages (for now)
+- Home page? (YaMovie)
+
+- Make marketing site nicer
+  - Add descriptive Aura's to the pictures on Splash
+    - "Call to action"
+- Andrew
+  - Make website more fun!
+  - Meet the team is too corporate
+- Fun icons (YaMovie)
+- Cooler "seperaters" between content
+- Make color variables (Scott made one on the client Repo)
+
+- Make responsive on phones
+
+  - MeetTheTeam
+  - UI
+
+- Next steps for UI?
+  - Make cards for destinations (YaMovie)
+  - TALK TO TEAM!
+
+### Low Priority
+
+Big Ideas:
+
+- Aura Community
+
+  - Creating communities for people that like the same auras
+  - Connect people that like the same auras
+
+- Implement Google API
+
+  - Use the indoor photos of restaurants
+
+- Making the experience personable
+  - Amazon took the personal factor out of shopping
+
+### Far in the Future
+
+Once Established:
+
+- Outlets
+
+  - Provides users with map of store and where the best seats are
+
+- Aura Reviews
+  - Spectrum Reviews
+  - Five stars don't say much about a place
+  - Not a Five star system like Yelp
+
+Quotes:
+
+- "Don't be afraid to be different" - Andrew
+- "Find a place where you can implement your own styles and find where you can use other peoples styles" - Andrew
