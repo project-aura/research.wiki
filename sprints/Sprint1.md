@@ -10,9 +10,10 @@
     - [Questions](#questions)
     - [Answers](#answers)
     - [Comments](#comments)
-  - [Standups](#standups)
-    - [Monday](#monday)
   - [Retrospective](#retrospective)
+    - [What did we do well?](#what-did-we-do-well)
+    - [What went wrong?](#what-went-wrong)
+    - [What can we do differently?](#what-can-we-do-differently)
   - [Devon End of Week Notes](#devon-end-of-week-notes)
     - [High Priority](#high-priority)
     - [Low Priority](#low-priority)
@@ -133,19 +134,9 @@ We need to discuss some things and hopefully get them organized:
   - Analytics
     - Popular interview question. "What are the quantitative metric of how you affected an application
 
-## Standups
-
-### Monday
-
-Devon:
-
-- Done:
-- Todo:
-- Blocked:
-
 ## Retrospective
 
-What did we do well?
+### What did we do well?
 
 - Good
   - We completed most of our tasks.
@@ -154,7 +145,7 @@ What did we do well?
   - Unifying theme
     - We made a clean marketing page.
 
-What went wrong?
+### What went wrong?
 
 - Stressful
 - Lack of communication
@@ -163,7 +154,7 @@ What went wrong?
 - Telling people stuff looks bad.
 - Scott didn't take ownership of a task this week and played flex
 
-What can we do differently?
+### What can we do differently?
 
 - Communication
 
