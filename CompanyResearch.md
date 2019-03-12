@@ -6,6 +6,7 @@
     - [Yelp Events](#yelp-events)
     - [Yelp Account](#yelp-account)
     - [APIs](#apis)
+    - [Decision to Scrape information](#decision-to-scrape-information)
 
 ## Yelp
 
@@ -41,3 +42,19 @@
 [Yelp Fusion](https://www.yelp.com/fusion) - "Come build with us using our REST API to help connect consumers and great local businesses!"
 
 [Yelp Sample Data](https://www.yelp.com/dataset) - "Access a subset of our businesses, reviews, and user data for use in personal, educational, and academic purposes."
+
+### Decision to Scrape information
+
+The company has decided to scrape public information from Yelp's public business pages.
+
+All in favor for this decision:
+
+- Devon
+- Emily
+- Ervin
+- Brock
+- Kevin
+
+All against this decision:
+
+- Scott
