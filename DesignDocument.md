@@ -2,6 +2,8 @@
 
 - [Design Doc](#design-doc)
   - [Summary](#summary)
+  - [Architecture](#architecture)
+    - [Complete Architecture](#complete-architecture)
   - [Features](#features)
     - [Searching](#searching)
       - [Searching w/ Profile](#searching-w-profile)
@@ -17,6 +19,12 @@
 Add any thoughts about how features should flow, look, interact, etc.
 
 Incorporate images (or links to images) of any sketches / diagramming that the team does to make sure everyone can contribute to the overall design.
+
+## Architecture
+
+### Complete Architecture
+
+![Full-Stack Architecture](https://raw.githubusercontent.com/project-aura/research/master/img/auraArchitecture.png "Full-Stack Architecture")
 
 ## Features
 
