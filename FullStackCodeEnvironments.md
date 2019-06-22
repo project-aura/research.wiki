@@ -80,4 +80,5 @@ Our data is hosted in three different MongoDB Atlas instances (not clusters, jus
 
 We came up with a graph to show how each code branch from the client connects to each code branch on the server.
 
-[Devon insert that graph you made.]
+![ProposedClientToServerCommunication](https://user-images.githubusercontent.com/47187041/59969283-bc1afc80-94fe-11e9-9d8a-6107dad9a613.jpg)
+
