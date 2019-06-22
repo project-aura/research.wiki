@@ -58,3 +58,7 @@ All in favor for this decision:
 All against this decision:
 
 - Scott
+
+All that abstain:
+
+- Jon
